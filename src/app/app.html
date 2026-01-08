@@ -1,2 +1,10 @@
 <h1>Hello {{ name }}!</h1>
 <button (click)="name = 'Angular'">Reset</button>
+
+<hr />
+<input #box (input)="val = box.value" />
+<p>You typed: {{ val }}</p>
+<button (click)="box.focus()">Focus the input</button>
+
+<hr />
+<app-template-reference-variables></app-template-reference-variables>

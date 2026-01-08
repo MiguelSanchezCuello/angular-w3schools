@@ -1,0 +1,16 @@
+<h3>Template Reference Variables (#var)</h3>
+<p>
+  Template reference variables are used to access a DOM element or an Angular component from a
+  template.
+</p>
+<p>
+  In this example, we create a template reference variable called <code>inputBox</code> to access
+  the input element and read its value when the button is clicked:
+</p>
+<div class="toolbar">
+  <input #inputBox type="text" placeholder="Type something..." (input)="current = inputBox.value" />
+  <button (click)="read(inputBox.value)">Read Value</button>
+  <button (click)="inputBox.focus()">Focus Input</button>
+  <span style="margin-left: 8px; color: #666">length={{ inputBox.value?.length || 0 }}</span>
+</div>
+<p>Current: {{ current || '(empty)' }}</p>
